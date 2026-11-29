@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · My Rough Page</title>
+<meta name="robots" content="noindex">
+<script>
+// Old CBSE addresses that aren't in the list of forwarding pages: try the same path on cbse.
+(function () {
+  var p = location.pathname;
+  if (/^\/(science|maths|social)\//.test(p) || /\.html$/.test(p)) {
+    location.replace("https://cbse.myroughpage.com/" + p.replace(/^\//, "") + location.search + location.hash);
+  }
+})();
+</script>
+</head><body style="font-family:system-ui,sans-serif;padding:24px;max-width:640px;margin:auto">
+<h1>Page not found</h1>
+<p>We couldn't find that page. <a href="/">Go to the My Rough Page home page</a> or
+<a href="https://cbse.myroughpage.com/">open the CBSE course</a>.</p>
+<p>Still stuck? Email <a href="mailto:support@myroughpage.com">support@myroughpage.com</a>.</p>
+</body></html>
