@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My Rough Page · Free step-by-step courses</title>
-<meta name="description" content="Free courses that explain each idea simply, work through questions step by step, and give you plenty to practise. CBSE and SAT are open now; NAPLAN is on the way.">
+<meta name="description" content="Free courses that explain each idea simply, work through questions step by step, and give you plenty to practise. CBSE, SAT, and GAT and SAAT are open now, with more exams on the way.">
 <link rel="canonical" href="https://myroughpage.com/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FBFBF8" media="(prefers-color-scheme: light)">
@@ -371,7 +371,7 @@ a { color: inherit; }
 @media (min-width: 1000px) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Course previews: each card borrows a hint of its course's own theme.
-   SAT and NAPLAN values are placeholders until their designers send tokens. */
+   SAT and Saudi values are placeholders until their designers send tokens. */
 .mrp-card[data-course="cbse"] {
   --card-accent: #12352D; --card-accent-text: #12352D; --card-tint: #FFFDF6;
   --card-pattern: linear-gradient(90deg, transparent 30px, #F0C9C1 30px, #F0C9C1 31.5px, transparent 31.5px),
@@ -387,12 +387,11 @@ a { color: inherit; }
   --card-pattern: linear-gradient(rgba(31, 79, 163, .10) 1px, transparent 1px),
                   linear-gradient(90deg, rgba(31, 79, 163, .10) 1px, transparent 1px);
 }
-.mrp-card[data-course="naplan"] {
-  --card-accent: #A63F16; --card-accent-text: #A63F16; --card-tint: #FBE6DA;
-  --card-pattern: radial-gradient(rgba(166, 63, 22, .22) 1.6px, transparent 2px);
+.mrp-card[data-course="saudi"] {
+  --card-accent: #0B6E4F; --card-accent-text: #0B6E4F; --card-tint: #E2F3EC;
+  --card-pattern: repeating-linear-gradient(45deg, rgba(11, 110, 79, .12) 0 1.5px, transparent 1.5px 10px);
 }
 .mrp-card[data-course="sat"] .mrp-card__hint { background-size: 16px 16px; }
-.mrp-card[data-course="naplan"] .mrp-card__hint { background-size: 14px 14px; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .mrp-card[data-course="cbse"] {
     --card-accent: #EEEADF; --card-accent-text: #EEEADF; --card-tint: #17211E;
@@ -401,7 +400,7 @@ a { color: inherit; }
   }
   :root:not([data-theme="light"]) .mrp-card[data-course="cbse"] .mrp-card__title { background: linear-gradient(transparent 52%, rgba(255, 228, 92, .3) 52%, rgba(255, 228, 92, .3) 92%, transparent 92%); }
   :root:not([data-theme="light"]) .mrp-card[data-course="sat"] { --card-accent: #9DB9F2; --card-accent-text: #9DB9F2; --card-tint: #182338; --card-pattern: linear-gradient(rgba(157, 185, 242, .10) 1px, transparent 1px), linear-gradient(90deg, rgba(157, 185, 242, .10) 1px, transparent 1px); }
-  :root:not([data-theme="light"]) .mrp-card[data-course="naplan"] { --card-accent: #F2A27E; --card-accent-text: #F2A27E; --card-tint: #34211A; --card-pattern: radial-gradient(rgba(242, 162, 126, .25) 1.6px, transparent 2px); }
+  :root:not([data-theme="light"]) .mrp-card[data-course="saudi"] { --card-accent: #8FE0B8; --card-accent-text: #8FE0B8; --card-tint: #14271F; --card-pattern: repeating-linear-gradient(45deg, rgba(143, 224, 184, .12) 0 1.5px, transparent 1.5px 10px); }
 }
 [data-theme="dark"] .mrp-card[data-course="cbse"] {
   --card-accent: #EEEADF; --card-accent-text: #EEEADF; --card-tint: #17211E;
@@ -410,7 +409,7 @@ a { color: inherit; }
 }
 [data-theme="dark"] .mrp-card[data-course="cbse"] .mrp-card__title { background: linear-gradient(transparent 52%, rgba(255, 228, 92, .3) 52%, rgba(255, 228, 92, .3) 92%, transparent 92%); }
 [data-theme="dark"] .mrp-card[data-course="sat"] { --card-accent: #9DB9F2; --card-accent-text: #9DB9F2; --card-tint: #182338; --card-pattern: linear-gradient(rgba(157, 185, 242, .10) 1px, transparent 1px), linear-gradient(90deg, rgba(157, 185, 242, .10) 1px, transparent 1px); }
-[data-theme="dark"] .mrp-card[data-course="naplan"] { --card-accent: #F2A27E; --card-accent-text: #F2A27E; --card-tint: #34211A; --card-pattern: radial-gradient(rgba(242, 162, 126, .25) 1.6px, transparent 2px); }
+[data-theme="dark"] .mrp-card[data-course="saudi"] { --card-accent: #8FE0B8; --card-accent-text: #8FE0B8; --card-tint: #14271F; --card-pattern: repeating-linear-gradient(45deg, rgba(143, 224, 184, .12) 0 1.5px, transparent 1.5px 10px); }
 
 /* More exams */
 .later { display: grid; gap: 0 32px; grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--brand-border); }
@@ -510,15 +509,19 @@ main { padding-bottom: 56px; }
           </div>
         </article>
 
-        <article class="mrp-card" data-course="naplan" aria-labelledby="c-naplan">
+        <article class="mrp-card" data-course="saudi" aria-labelledby="c-saudi">
           <div class="mrp-card__hint">
-            <h3 class="mrp-card__title" id="c-naplan">NAPLAN</h3>
-            <span class="mrp-badge mrp-badge--soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>Coming soon</span>
+            <h3 class="mrp-card__title" id="c-saudi">GAT and SAAT</h3>
+            <span class="mrp-badge mrp-badge--open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/></svg>Open now</span>
           </div>
           <div class="mrp-card__body">
-            <p class="mrp-card__where">Australia · National assessment</p>
-            <p class="mrp-card__desc">Practice for Australia's national literacy and numeracy assessment, taken in Years 3, 5, 7 and 9.</p>
-            <div class="mrp-card__foot"><p class="mrp-card__note">Not open yet.</p></div>
+            <p class="mrp-card__where">Saudi Arabia · University admissions</p>
+            <p class="mrp-card__desc">Preparation for the Qiyas tests for university admission: GAT (Qudurat), the general aptitude test, and SAAT (Tahsili), the achievement test.</p>
+            <div class="mrp-card__foot">
+              <a class="mrp-btn" href="https://saudi.myroughpage.com/">Go to GAT and SAAT
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
           </div>
         </article>
 
@@ -537,9 +540,8 @@ main { padding-bottom: 56px; }
         <li><div class="later__top"><h3>AP Exams</h3><span class="later__where">United States</span></div><p>End-of-course exams in Advanced Placement subjects, taken in high school.</p></li>
         <li><div class="later__top"><h3>11+</h3><span class="later__where">United Kingdom</span></div><p>Entrance tests for some UK secondary schools, usually taken in Year 6.</p></li>
         <li><div class="later__top"><h3>GCSE</h3><span class="later__where">United Kingdom</span></div><p>The qualifications most students in England, Wales and Northern Ireland take at 16.</p></li>
+        <li><div class="later__top"><h3>NAPLAN</h3><span class="later__where">Australia</span></div><p>Australia's national literacy and numeracy assessment, taken in Years 3, 5, 7 and 9.</p></li>
         <li><div class="later__top"><h3>Selective school tests</h3><span class="later__where">Australia</span></div><p>Entry tests for academically selective high schools in Australian states.</p></li>
-        <li><div class="later__top"><h3>GAT (Qudurat)</h3><span class="later__where">Saudi Arabia</span></div><p>The Qiyas general aptitude test of verbal and quantitative reasoning, for school leavers applying to university.</p></li>
-        <li><div class="later__top"><h3>SAAT (Tahsili)</h3><span class="later__where">Saudi Arabia</span></div><p>The Qiyas achievement test of high-school subjects, in a scientific track and a theoretical track.</p></li>
         <li><div class="later__top"><h3>PGAT</h3><span class="later__where">Saudi Arabia</span></div><p>The Qiyas aptitude test for graduates applying to master's, PhD and postgraduate diploma programmes.</p></li>
         <li><div class="later__top"><h3>STEP</h3><span class="later__where">Saudi Arabia</span></div><p>A CEFR-aligned English test used for university admission, scholarships and government applications.</p></li>
         <li><div class="later__top"><h3>IELTS</h3><span class="later__where">Worldwide</span></div><p>An English-language test for study, work and migration.</p></li>
